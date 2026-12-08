@@ -1,7 +1,9 @@
 # Ce fichier crée la fenetre, affiche la page d'accueil et lance la grille Hammouma Chiraz #
 import tkinter as tk
 from ecran_accueil import page_accueil
-from jeu_wordle import GrilleWordle
+from jeu_wordle import Jeuwordle, GrilleWordle
+from mot import Mot
+from ecran_fin import page_fin
 
 def jouer(joueur):
     for element in fenetre.winfo_children():
